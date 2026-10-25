@@ -167,3 +167,6 @@ bash
 pg_dump -U postgres -h localhost -p 5432 mydatabase > mydatabase_dump.sql
 
 When you run this command, pg_dump will connect to the PostgreSQL server and generate a SQL script that contains all the data and schema definitions for the specified database. This script will be saved to the specified file (mydatabase_dump.sql in this example). You can then use this file to restore the database at a later time using the psql utility.
+
+* Alternatives
+- [[https://github.com/malisper/pgrust][malisper/pgrust: Postgres rewritten in Rust, now faster than Postgres and Clickhouse]]
